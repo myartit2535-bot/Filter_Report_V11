@@ -1,0 +1,10 @@
+Python
+pycache/ *.pyc .venv/
+Build artifacts
+build/ dist/ *.spec
+User data (Local generated)
+*.xlsx *.sqlite *.sqlite-journal *.json !config/parsing_config.json
+Local settings
+frv_settings.json frv_state.json
+Inno Setup output
+Output/
